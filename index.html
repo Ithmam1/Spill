@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<title>Spill Times</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<p>ISSUE 01 · DAILY CONVERSATIONS</p>
+<h1>SPILL <span>TIMES</span></h1>
+<nav>The Feed · Spill It · Reactions · The Vote</nav>
+</header>
+<main>
+<h2>Everyone is thinking it.<br>Nobody is saying it.</h2>
+<div class="box">
+<input id="name" placeholder="Your name (blank = Anonymous)">
+<textarea id="text" placeholder="Spill it..."></textarea>
+<button onclick="addPost()">Spill It</button>
+</div>
+<div id="feed"></div>
+<section class="box" id="vote">
+<h3>THE VOTE</h3>
+<p class="poll-q">Should morning classes start later?</p>
+<button onclick="vote(0)">Yes, please</button>
+<button onclick="vote(1)">No, keep it</button>
+<p id="poll-result"></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

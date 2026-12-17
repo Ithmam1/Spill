@@ -1,0 +1,21 @@
+body{margin:0;background:#f5efe0;color:#1c1917;font-family:Georgia,serif}
+header{text-align:center;border-bottom:4px solid #1c1917;padding:24px}
+header p{letter-spacing:4px;font-family:Arial;font-size:12px;font-weight:bold}
+h1{font-size:72px;margin:8px}
+h1 span{color:#b91c1c}
+nav{font-family:Arial;font-weight:bold}
+main{max-width:800px;margin:auto;padding:28px}
+h2{font-size:52px;line-height:1;text-align:center}
+.box,article{background:white;border:2px solid #1c1917;padding:22px;margin:20px 0;box-shadow:7px 7px 0 #1c1917}
+input,textarea{width:100%;padding:15px;margin:8px 0;font-size:17px;box-sizing:border-box}
+button{background:#b91c1c;color:white;border:0;padding:14px 30px;border-radius:30px;font-weight:bold;cursor:pointer}
+article small{font-family:Arial;font-weight:bold;letter-spacing:2px;color:#b91c1c}
+article p{font-size:27px;line-height:1.35}
+@media(max-width:700px){h1{font-size:46px}h2{font-size:38px}}
+
+.react{background:white;color:#b91c1c;border:2px solid #b91c1c;padding:8px 18px}
+#vote{text-align:center}
+#vote h3{font-family:Arial;letter-spacing:3px;color:#b91c1c}
+.poll-q{font-size:27px}
+#vote button{margin:6px}
+#poll-result{font-family:Arial;font-weight:bold}
